@@ -22,7 +22,7 @@ export interface BeforeAfterCase {
 }
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://dr-nicolas-martins.vercel.app'
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://drnicolaslandingpage.vercel.app'
 
 export const SITE_METADATA = {
   title: 'Dr. Nicolas Martins | Dentista em Torres RS e Litoral SC', // 56 chars (50-60)
