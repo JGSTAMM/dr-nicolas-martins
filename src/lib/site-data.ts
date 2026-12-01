@@ -37,8 +37,8 @@ export const SITE_METADATA = {
   phoneRaw: '5554996324245',
   instagram: 'https://www.instagram.com/dr.nicolasmartins/',
   instagramHandle: '@dr.nicolasmartins',
-  instagramVideoUrl: 'https://www.instagram.com/p/DFp-xsKOU2t/',
-  instagramVideoEmbedUrl: 'https://www.instagram.com/p/DFp-xsKOU2t/embed/',
+  instagramVideoUrl: 'https://www.instagram.com/reel/DFp-xsKOU2t/',
+  instagramVideoEmbedUrl: 'https://www.instagram.com/reel/DFp-xsKOU2t/embed/',
   threadsUrl: 'https://www.threads.net/@dr.nicolasmartins',
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Dr.+Nicolas+Martins+-+Clinic+R.+Jos%C3%A9+Lu%C3%ADs+de+Freitas+Centro+Torres+RS+95560-000',

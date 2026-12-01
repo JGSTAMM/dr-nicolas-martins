@@ -155,7 +155,7 @@ describe('Padrão 100/100 de SEO Técnico, Geo-SEO, GEO e Social Preview — Dr.
     expect(fs.existsSync(path.resolve('src/app/links/page.tsx'))).toBe(true)
     expect(SITE_METADATA.phoneRaw).toBe('5554996324245')
     expect(SITE_METADATA.instagram).toBe('https://www.instagram.com/dr.nicolasmartins/')
-    expect(SITE_METADATA.instagramVideoUrl).toBe('https://www.instagram.com/p/DFp-xsKOU2t/')
+    expect(SITE_METADATA.instagramVideoUrl).toBe('https://www.instagram.com/reel/DFp-xsKOU2t/')
     expect(SITE_METADATA.address.fullFormatted).toContain('R. José Luís de Freitas')
   })
 })
