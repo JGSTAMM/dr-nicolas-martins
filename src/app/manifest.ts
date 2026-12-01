@@ -3,13 +3,13 @@ import { SITE_METADATA } from '@/lib/site-data'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Dra. Daiane Medeiros - Odontologia',
-    short_name: 'Dra. Daiane',
+    name: 'Dr. Nicolas Martins - Clinic',
+    short_name: 'Dr. Nicolas',
     description: SITE_METADATA.description,
     start_url: '/',
     display: 'standalone',
-    background_color: '#FAF7F2',
-    theme_color: '#1C1512',
+    background_color: '#0A0A0C',
+    theme_color: '#0A0A0C',
     icons: [
       {
         src: '/favicon.ico',

@@ -8,7 +8,7 @@ export function generateHomeJsonLd() {
         '@type': 'Dentist',
         '@id': `${SITE_URL}#dentist`,
         name: SITE_METADATA.clinicName,
-        alternateName: ['Dra. Daiane Medeiros', 'Consultório Dra. Daiane Medeiros Torres'],
+        alternateName: ['Dr. Nicolas Martins', 'Clínica Dr. Nicolas Martins Torres'],
         description: SITE_METADATA.description,
         url: SITE_URL,
         telephone: SITE_METADATA.phone,
@@ -34,13 +34,13 @@ export function generateHomeJsonLd() {
         areaServed: [
           {
             '@type': 'City',
-            name: 'Passo de Torres',
-            addressRegion: 'SC',
+            name: 'Torres',
+            addressRegion: 'RS',
           },
           {
             '@type': 'City',
-            name: 'Torres',
-            addressRegion: 'RS',
+            name: 'Passo de Torres',
+            addressRegion: 'SC',
           },
           {
             '@type': 'AdministrativeArea',
@@ -51,31 +51,17 @@ export function generateHomeJsonLd() {
             name: 'Extremo Sul Catarinense',
           },
         ],
-        openingHoursSpecification: [
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-            opens: '08:30',
-            closes: '18:30',
-          },
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Saturday'],
-            opens: '08:30',
-            closes: '12:00',
-          },
-        ],
         sameAs: [
           SITE_METADATA.instagram,
+          SITE_METADATA.threadsUrl,
           SITE_METADATA.googleMapsUrl,
         ],
         founder: {
           '@type': 'Person',
           '@id': `${SITE_URL}#doctor`,
           name: SITE_METADATA.name,
-          jobTitle: 'Cirurgiã-Dentista',
-          identifier: SITE_METADATA.cro,
-          sameAs: SITE_METADATA.instagram,
+          jobTitle: 'Cirurgião-Dentista',
+          sameAs: [SITE_METADATA.instagram, SITE_METADATA.threadsUrl],
         },
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
@@ -95,14 +81,28 @@ export function generateHomeJsonLd() {
         '@type': 'Person',
         '@id': `${SITE_URL}#doctor`,
         name: SITE_METADATA.name,
-        jobTitle: 'Cirurgiã-Dentista',
+        jobTitle: 'Cirurgião-Dentista',
         worksFor: {
           '@id': `${SITE_URL}#dentist`,
         },
-        identifier: SITE_METADATA.cro,
-        description: 'Cirurgiã-Dentista graduada há mais de 4 anos, com foco em Endodontia Mecanizada, Clareamento Dental, Estética e Clínica Geral em Passo de Torres/SC e Torres/RS.',
-        image: `${SITE_URL}/images/dra-daiane-avatar.jpg`,
-        sameAs: SITE_METADATA.instagram,
+        description:
+          'Cirurgião-Dentista com atuação em Torres/RS e Santa Catarina, focado em estética do sorriso, facetas em resina composta, clareamento dental e reabilitação oral.',
+        image: `${SITE_URL}/images/dr-nicolas-avatar.jpg`,
+        sameAs: [SITE_METADATA.instagram, SITE_METADATA.threadsUrl],
+      },
+      {
+        '@type': 'VideoObject',
+        '@id': `${SITE_URL}#featured-video`,
+        name: 'Dr. Nicolas Martins — Odontologia Estética e Bastidores Clínicos',
+        description:
+          'Vídeo em destaque do Dr. Nicolas Martins mostrando atendimento e estética do sorriso em Torres/RS.',
+        thumbnailUrl: `${SITE_URL}/images/dr-nicolas-atendimento.jpg`,
+        uploadDate: '2025-02-04T12:00:00-03:00',
+        embedUrl: SITE_METADATA.instagramVideoEmbedUrl,
+        contentUrl: SITE_METADATA.instagramVideoUrl,
+        publisher: {
+          '@id': `${SITE_URL}#dentist`,
+        },
       },
       {
         '@type': 'WebSite',
@@ -155,8 +155,7 @@ export function generateArticleJsonLd(article: Article) {
     author: {
       '@type': 'Person',
       name: SITE_METADATA.name,
-      jobTitle: 'Cirurgiã-Dentista',
-      identifier: SITE_METADATA.cro,
+      jobTitle: 'Cirurgião-Dentista',
       url: SITE_URL,
     },
     publisher: {

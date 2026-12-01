@@ -467,19 +467,19 @@ export default function DentalScene3D({
     const masterGroup = new THREE.Group()
     scene.add(masterGroup)
 
-    // Anatomical 3D Molar Tooth
+    // Anatomical 3D Molar Tooth (Pearlescent Porcelain under Gold Studio Lighting)
     const toothGeometry = createAnatomicalToothGeometry()
     const toothMaterial = new THREE.MeshPhysicalMaterial({
-      color: new THREE.Color(0xfdfbf7),
-      emissive: new THREE.Color(0x2b1d16),
-      emissiveIntensity: 0.08,
-      roughness: 0.16,
-      metalness: 0.04,
+      color: new THREE.Color(0xfaf8f5),
+      emissive: new THREE.Color(0x1f190e),
+      emissiveIntensity: 0.14,
+      roughness: 0.14,
+      metalness: 0.06,
       clearcoat: 1.0,
-      clearcoatRoughness: 0.08,
-      sheen: 0.55,
-      sheenColor: new THREE.Color(0xf6e6cf),
-      reflectivity: 0.9,
+      clearcoatRoughness: 0.06,
+      sheen: 0.65,
+      sheenColor: new THREE.Color(0xf5e1a4),
+      reflectivity: 0.95,
     })
 
     const toothMesh = new THREE.Mesh(toothGeometry, toothMaterial)
@@ -488,11 +488,11 @@ export default function DentalScene3D({
 
     // Golden Precision Orbital Rings
     const ringMaterial = new THREE.MeshStandardMaterial({
-      color: new THREE.Color(0xc5a059),
-      metalness: 0.92,
-      roughness: 0.22,
-      emissive: new THREE.Color(0x735732),
-      emissiveIntensity: 0.18,
+      color: new THREE.Color(0xd4af37),
+      metalness: 0.94,
+      roughness: 0.18,
+      emissive: new THREE.Color(0x876514),
+      emissiveIntensity: 0.25,
     })
 
     const ringGeometry1 = new THREE.TorusGeometry(2.35, 0.022, 16, 120)
@@ -528,34 +528,34 @@ export default function DentalScene3D({
     )
 
     const particleMaterial = new THREE.PointsMaterial({
-      color: new THREE.Color(0xc5a059),
-      size: 0.065,
+      color: new THREE.Color(0xf5e1a4),
+      size: 0.068,
       transparent: true,
-      opacity: 0.75,
+      opacity: 0.85,
     })
 
     const particles = new THREE.Points(particleGeometry, particleMaterial)
     masterGroup.add(particles)
 
-    // Studio Lighting Setup for Porcelain Highlights & Warm Reflections
-    const ambientLight = new THREE.AmbientLight(0xfff8f0, 1.3)
+    // Studio Lighting Setup for Porcelain Highlights & Gold Reflections on Black
+    const ambientLight = new THREE.AmbientLight(0xfff8eb, 1.15)
     scene.add(ambientLight)
 
-    const keyLight = new THREE.DirectionalLight(0xffffff, 2.3)
+    const keyLight = new THREE.DirectionalLight(0xffffff, 2.4)
     keyLight.position.set(5, 7, 6)
     scene.add(keyLight)
 
-    const fillLight = new THREE.DirectionalLight(0xf3dfc1, 1.4)
+    const fillLight = new THREE.DirectionalLight(0xf5e1a4, 1.55)
     fillLight.position.set(-6, 3, 4)
     scene.add(fillLight)
 
-    const goldenRimLight = new THREE.DirectionalLight(0xc5a059, 2.2)
+    const goldenRimLight = new THREE.DirectionalLight(0xd4af37, 2.6)
     goldenRimLight.position.set(-5, -4, -5)
     scene.add(goldenRimLight)
 
-    const rubyAccentLight = new THREE.PointLight(0x721828, 1.6, 16)
-    rubyAccentLight.position.set(2, -4, 3)
-    scene.add(rubyAccentLight)
+    const goldAccentLight = new THREE.PointLight(0xd4af37, 2.1, 18)
+    goldAccentLight.position.set(2, -4, 3)
+    scene.add(goldAccentLight)
 
     // Interactive State (Mouse + Scroll Parallax)
     let targetMouseX = 0

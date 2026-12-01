@@ -7,8 +7,8 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     scroll-behavior: smooth;
-    color: #1C1512;
-    background-color: #FAF7F2;
+    color: #FAF8F5;
+    background-color: #09090B;
   }
 
   body {
@@ -40,17 +40,16 @@
   animation: shimmer 2.5s infinite;
 }
 
-/* 3D Glassmorphism */
-.glass-panel {
-  background: rgba(255, 255, 255, 0.75);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(223, 193, 123, 0.25);
-}
-
-.glass-panel-dark {
-  background: rgba(28, 21, 18, 0.85);
+/* Dark Luxury Glassmorphism */
+.glass-obsidian {
+  background: rgba(17, 17, 20, 0.78);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(197, 160, 89, 0.3);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F5E1A4 0%, #D4AF37 50%, #B58D26 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }

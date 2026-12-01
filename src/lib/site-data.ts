@@ -11,36 +11,53 @@ export interface Article {
   keyTakeaways: string[]
 }
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://dra-daiane-medeiros.vercel.app'
+export interface BeforeAfterCase {
+  id: string
+  label: string
+  title: string
+  procedure: string
+  summary: string
+  image: string
+  alt: string
+}
+
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://dr-nicolas-martins.vercel.app'
 
 export const SITE_METADATA = {
-  title: 'Dra. Daiane Medeiros | Dentista Passo de Torres e Torres', // 56 chars (50-60 range)
-  description: 'Consultório da Dra. Daiane Medeiros em Passo de Torres/SC e Torres/RS. Endodontia mecanizada, clareamento dental e clínica geral. Agende sua consulta!', // 151 chars (120-160 range)
+  title: 'Dr. Nicolas Martins | Dentista em Torres RS e Litoral SC', // 56 chars (50-60)
+  description:
+    'Dr. Nicolas Martins - Clinic em Torres/RS e SC. Facetas estéticas, lentes dentais, clareamento e odontologia moderna. Agende sua avaliação no WhatsApp!', // 152 chars (120-160)
   canonical: '/',
-  name: 'Dra. Daiane Medeiros Torres',
-  cro: 'CRO/SC 24960',
-  clinicName: 'Consultório Odontológico Dra. Daiane Medeiros',
-  phone: '+55 51 99778-6269',
-  phoneRaw: '5551997786269',
-  instagram: 'https://www.instagram.com/dra_daiane_medeiros',
-  instagramHandle: '@dra_daiane_medeiros',
-  googleMapsUrl: 'https://maps.app.goo.gl/mTcp9Z8oZKtXXEVD9?g_st=iw',
+  name: 'Dr. Nicolas Martins',
+  specialtyLabel: 'Cirurgião-Dentista • SC - RS',
+  clinicName: 'Dr. Nicolas Martins - Clinic',
+  phone: '+55 54 99632-4245',
+  phoneDisplay: '(54) 99632-4245',
+  phoneRaw: '5554996324245',
+  instagram: 'https://www.instagram.com/dr.nicolasmartins/',
+  instagramHandle: '@dr.nicolasmartins',
+  instagramVideoUrl: 'https://www.instagram.com/p/DFp-xsKOU2t/',
+  instagramVideoEmbedUrl: 'https://www.instagram.com/p/DFp-xsKOU2t/embed/',
+  threadsUrl: 'https://www.threads.net/@dr.nicolasmartins',
+  googleMapsUrl:
+    'https://www.google.com/maps/search/?api=1&query=Dr.+Nicolas+Martins+-+Clinic+R.+Jos%C3%A9+Lu%C3%ADs+de+Freitas+Centro+Torres+RS+95560-000',
   address: {
-    street: 'Rua Nereu Ramos, 179 - Sala 01',
+    street: 'R. José Luís de Freitas',
     neighborhood: 'Centro',
-    city: 'Passo de Torres',
-    state: 'SC',
-    postalCode: '88980-000',
+    city: 'Torres',
+    state: 'RS',
+    postalCode: '95560-000',
     country: 'BR',
-    fullFormatted: 'Rua Nereu Ramos, 179 - Sala 01 - Centro, Passo de Torres - SC, CEP 88980-000',
+    fullFormatted: 'R. José Luís de Freitas - Centro, Torres - RS, CEP 95560-000',
   },
   geo: {
-    region: 'BR-SC',
-    placename: 'Passo de Torres, Santa Catarina, Brasil',
-    latitude: -29.3222468,
-    longitude: -49.723874,
+    region: 'BR-RS',
+    placename: 'Torres, Rio Grande do Sul, Brasil',
+    latitude: -29.3353,
+    longitude: -49.7269,
   },
-  hours: 'Segunda a Sexta: 08:30 às 18:30 | Sábados com agendamento prévio',
+  hours: 'Atendimento em Torres/RS e Litoral SC • Agendamento via WhatsApp',
   developer: {
     name: 'Pixirica Tecnologias',
     url: 'https://pixirica.com',
@@ -48,279 +65,373 @@ export const SITE_METADATA = {
 }
 
 export const LINKS_PAGE_METADATA = {
-  title: 'Links e Agendamento | Dra. Daiane Medeiros Dentista SC', // 54 chars (50-60 range)
-  description: 'Links rápidos da Dra. Daiane Medeiros (CRO-SC 24960): agende consulta via WhatsApp, veja a localização no Google Maps em Passo de Torres/SC e Torres/RS.', // 152 chars (120-160 range)
+  title: 'Links e Agendamento | Dr. Nicolas Martins Dentista RS SC', // 56 chars (50-60)
+  description:
+    'Links oficiais do Dr. Nicolas Martins em Torres/RS e SC: agende avaliação pelo WhatsApp, veja resultados reais, rota no Google Maps e Instagram oficial.', // 153 chars (120-160)
   canonical: '/links',
 }
 
 export const WHATSAPP_LINKS = {
-  general: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dra.%20Daiane!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20odontol%C3%B3gica%20no%20consult%C3%B3rio%20em%20Passo%20de%20Torres.&utm_source=site&utm_medium=landingpage&utm_content=btn_geral`,
-  urgency: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dra.%20Daiane!%20Preciso%20de%20um%20atendimento%20de%20urg%C3%AAncia%20odontol%C3%B3gica%20por%20favor.&utm_source=site&utm_medium=landingpage&utm_content=btn_urgencia`,
-  whitening: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dra.%20Daiane!%20Tenho%20interesse%20em%20saber%20mais%20sobre%20o%20Clareamento%20Dental.&utm_source=site&utm_medium=landingpage&utm_content=btn_clareamento`,
-  rootCanal: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dra.%20Daiane!%20Gostaria%20de%20tirar%20d%C3%BAvidas%20e%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Endodontia%20%28Tratamento%20de%20Canal%29.&utm_source=site&utm_medium=landingpage&utm_content=btn_canal`,
-  routine: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dra.%20Daiane!%20Recebi%20o%20lembrete%20e%20quero%20agendar%20minha%20consulta%20de%20revis%C3%A3o%20anual.&utm_source=site&utm_medium=landingpage&utm_content=btn_revisao`,
+  general: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dr.%20Nicolas!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20odontol%C3%B3gica%20em%20Torres.&utm_source=site&utm_medium=landingpage&utm_content=btn_geral`,
+  veneers: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dr.%20Nicolas!%20Tenho%20interesse%20em%20saber%20mais%20sobre%20Facetas%20em%20Resina%20e%20Lentes%20Dentais.&utm_source=site&utm_medium=landingpage&utm_content=btn_facetas`,
+  whitening: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dr.%20Nicolas!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Clareamento%20Dental.&utm_source=site&utm_medium=landingpage&utm_content=btn_clareamento`,
+  rehabilitation: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dr.%20Nicolas!%20Quero%20agendar%20um%20planejamento%20de%20Reabilita%C3%A7%C3%A3o%20Est%C3%A9tica%20do%20Sorriso.&utm_source=site&utm_medium=landingpage&utm_content=btn_reabilitacao`,
+  urgency: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dr.%20Nicolas!%20Preciso%20de%20um%20atendimento%20odontol%C3%B3gico%20priorit%C3%A1rio%20por%20favor.&utm_source=site&utm_medium=landingpage&utm_content=btn_urgencia`,
+  routine: `https://api.whatsapp.com/send?phone=${SITE_METADATA.phoneRaw}&text=Ol%C3%A1%2C%20Dr.%20Nicolas!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20est%C3%A9tica%20e%20revis%C3%A3o%20do%20sorriso.&utm_source=site&utm_medium=landingpage&utm_content=btn_revisao`,
 }
 
 export const QUICK_LINKS = [
   {
-    title: 'Agende por aqui sua Avaliação',
-    description: 'Atendimento humanizado pelo WhatsApp oficial',
+    title: 'Agende sua Avaliação no WhatsApp',
+    description: 'Atendimento direto e personalizado em Torres/RS e SC',
     url: WHATSAPP_LINKS.general,
     icon: 'MessageCircle',
     highlight: true,
     badge: 'Mais Rápido',
   },
   {
-    title: 'Urgências e Dor de Dente',
-    description: 'Prioridade no atendimento para alívio imediato',
+    title: 'Facetas em Resina & Lentes Dentais',
+    description: 'Transformação natural com planejamento estético exclusivo',
+    url: WHATSAPP_LINKS.veneers,
+    icon: 'Sparkles',
+    highlight: false,
+    badge: 'Estética',
+  },
+  {
+    title: 'Clareamento Dental Supervisionado',
+    description: 'Luminosidade segura com proteção do esmalte',
+    url: WHATSAPP_LINKS.whitening,
+    icon: 'ShieldCheck',
+    highlight: false,
+    badge: 'Brilho Natural',
+  },
+  {
+    title: 'Urgências & Atendimento Prioritário',
+    description: 'Suporte clínico ágil quando você mais precisa',
     url: WHATSAPP_LINKS.urgency,
     icon: 'AlertCircle',
     highlight: false,
     badge: 'Prioritário',
   },
   {
-    title: 'Clareamento Dental Estético',
-    description: 'Laser e caseiro supervisionado com segurança',
-    url: WHATSAPP_LINKS.whitening,
-    icon: 'Sparkles',
-    highlight: false,
-    badge: 'Estética',
-  },
-  {
-    title: 'Endodontia Mecanizada (Canal)',
-    description: 'Procedimento preciso, ágil e livre de dor',
-    url: WHATSAPP_LINKS.rootCanal,
-    icon: 'ShieldCheck',
-    highlight: false,
-    badge: 'Especialidade',
-  },
-  {
-    title: 'Ver Localização no Google Maps',
-    description: 'Rua Nereu Ramos, 179 - Sala 01, Centro',
+    title: 'Localização no Google Maps',
+    description: 'R. José Luís de Freitas - Centro, Torres - RS',
     url: SITE_METADATA.googleMapsUrl,
     icon: 'MapPin',
     highlight: false,
-    badge: 'Passo de Torres',
+    badge: 'Torres / RS',
   },
   {
     title: 'Acompanhe no Instagram',
-    description: 'Dicas diárias, bastidores e casos clínicos',
+    description: 'Bastidores, casos reais de antes e depois e vídeos',
     url: SITE_METADATA.instagram,
     icon: 'Instagram',
     highlight: false,
-    badge: '@dra_daiane_medeiros',
+    badge: '@dr.nicolasmartins',
   },
 ]
 
 export const PROCEDURES = [
   {
-    id: 'endodontia',
-    name: 'Endodontia Mecanizada',
-    subtitle: 'Tratamento de Canal Digital',
-    description: 'Tecnologia rotatória avançada que permite tratar canais radiculares em tempo reduzido, com anestesia precisa e recuperação confortável, salvando dentes naturais comprometidos.',
-    benefits: ['Procedimento até 3x mais rápido', 'Sem dor durante o procedimento', 'Preservação do dente natural', 'Localizador apical digital'],
+    id: 'facetas',
+    name: 'Facetas em Resina & Lentes',
+    subtitle: 'Harmonização do Sorriso',
+    description:
+      'Escultura dental de alta precisão em resina composta estratificada ou cerâmica, devolvendo proporção, textura natural e brilho sem aspecto artificial.',
+    benefits: [
+      'Desgaste mínimo ou zero do dente natural',
+      'Planejamento personalizado para o rosto',
+      'Acabamento e polimento espelhado',
+      'Correção de forma, cor e diastemas',
+    ],
     featured: true,
   },
   {
     id: 'clareamento',
     name: 'Clareamento Dental',
-    subtitle: 'Consultório & Caseiro Supervisionado',
-    description: 'Devolva a cor natural e a luminosidade ao seu sorriso de forma segura. Protocolo com agentes dessensibilizantes de ponta que protegem o esmalte dos dentes.',
-    benefits: ['Não enfraquece os dentes', 'Café permitido durante o processo', 'Gel de padrão internacional', 'Dentes visivelmente mais brancos'],
+    subtitle: 'Consultório & Caseiro',
+    description:
+      'Protocolo seguro que remove pigmentações profundas sem enfraquecer o esmalte, com agentes dessensibilizantes que garantem conforto.',
+    benefits: [
+      'Preservação total do esmalte dentário',
+      'Controle rigoroso de sensibilidade',
+      'Acompanhamento clínico em cada etapa',
+      'Luminosidade natural e duradoura',
+    ],
     featured: true,
   },
   {
-    id: 'profilaxia',
-    name: 'Profilaxia e Prevenção',
-    subtitle: 'Limpeza Profunda Periódica',
-    description: 'Remoção de cálculo (tártaro), placa bacteriana e manchas por ultrassom e polimento profilático. Essencial a cada 6 meses para proteger a saúde gengival.',
-    benefits: ['Prevenção de gengivite e periodontite', 'Hálito fresco e limpo', 'Detecção precoce de cáries', 'Aplicação tópica de flúor'],
+    id: 'reabilitacao',
+    name: 'Reabilitação Oral & Estética',
+    subtitle: 'Função + Estética Integrada',
+    description:
+      'Restabelecimento completo da mastigação, dimensão vertical e estética do sorriso com materiais contemporâneos de alta resistência.',
+    benefits: [
+      'Equilíbrio oclusal e conforto articular',
+      'Integração entre estética e função',
+      'Materiais biomiméticos de última geração',
+      'Plano de tratamento por etapas claras',
+    ],
     featured: true,
   },
   {
     id: 'restauracoes',
-    name: 'Restaurações Estéticas',
-    subtitle: 'Resinas Compostas Nanoparticuladas',
-    description: 'Reconstrução anatômica e estética de dentes com fraturas ou lesões cariosas, mimetizando as nuances naturais de cor e translucidez do sorriso.',
-    benefits: ['Cor idêntica ao esmalte', 'Alta resistência mecânica', 'Acabamento e polimento de alto brilho', 'Sem uso de metais escuros'],
+    name: 'Restaurações Biomiméticas',
+    subtitle: 'Resinas Nanoparticuladas',
+    description:
+      'Reconstrução anatômica de dentes com fraturas ou cáries antigas, reproduzindo fielmente as nuances de cor e translucidez natural.',
+    benefits: [
+      'Substituição de amálgamas escurecidos',
+      'Selamento marginal de alta durabilidade',
+      'Estética imperceptível ao sorrir',
+      'Técnica conservadora',
+    ],
     featured: false,
   },
   {
-    id: 'cirurgias',
-    name: 'Cirurgias e Extrações',
-    subtitle: 'Procedimentos Minimamente Invasivos',
-    description: 'Remoção de dentes condenados, terceiros molares (sisos) e pequenas correções teciduais com rigorosa biossegurança e recuperação assistida.',
-    benefits: ['Técnicas atraumáticas', 'Orientações pós-operatórias detalhadas', 'Biossegurança hospitalar', 'Acompanhamento pós-cirúrgico'],
+    id: 'profilaxia',
+    name: 'Profilaxia & Prevenção',
+    subtitle: 'Manutenção de Alto Padrão',
+    description:
+      'Limpeza ultrassônica, remoção de biofilme e polimento profissional para manter gengivas saudáveis e prolongar a vida útil de facetas e restaurações.',
+    benefits: [
+      'Prevenção de gengivite e tártaro',
+      'Manutenção do brilho de resinas',
+      'Diagnóstico preventivo digital',
+      'Hálito fresco e conforto periodontal',
+    ],
     featured: false,
   },
   {
-    id: 'odontopediatria',
-    name: 'Odontopediatria e Família',
-    subtitle: 'Cuidado Especial para os Pequenos',
-    description: 'Atendimento calmo, lúdico e acolhedor para crianças e adolescentes. Criamos uma relação de afeto e segurança com o consultório odontológico.',
-    benefits: ['Ambiente sem traumas', 'Prevenção desde a primeira infância', 'Orientação para pais', 'Abordagem humanizada'],
+    id: 'urgencias',
+    name: 'Clínica Geral & Urgências',
+    subtitle: 'Cuidado Ágil e Preciso',
+    description:
+      'Diagnóstico clínico detalhado, alívio imediato de dor aguda, fraturas dentárias e acompanhamento contínuo para pacientes de Torres/RS e SC.',
+    benefits: [
+      'Alívio rápido de dor e desconforto',
+      'Protocolo rigoroso de biossegurança',
+      'Atendimento humanizado e transparente',
+      'Acesso central em Torres/RS',
+    ],
     featured: false,
   },
 ]
 
+export const BEFORE_AFTER_CASES: BeforeAfterCase[] = [
+  {
+    id: 'caso-01',
+    label: 'Caso 01',
+    title: 'Harmonização & Alinhamento em Resina',
+    procedure: 'Facetas em Resina Composta',
+    summary:
+      'Correção de proporção, fechamento de pequenos espaços e uniformização de cor preservando a naturalidade masculina do sorriso.',
+    image: '/images/antes-depois-1.jpg',
+    alt: 'Antes e depois de facetas em resina composta realizado pelo Dr. Nicolas Martins em paciente masculino',
+  },
+  {
+    id: 'caso-02',
+    label: 'Caso 02',
+    title: 'Reabilitação Estética & Luminosidade',
+    procedure: 'Design do Sorriso + Resinas',
+    summary:
+      'Transformação completa do arco superior com anatomia detalhada, brilho natural e equilíbrio facial.',
+    image: '/images/antes-depois-2.jpg',
+    alt: 'Antes e depois de reabilitação estética do sorriso realizado pelo Dr. Nicolas Martins',
+  },
+  {
+    id: 'caso-03',
+    label: 'Caso 03',
+    title: 'Delicadeza, Simetria & Naturalidade',
+    procedure: 'Estética Dental Conservadora',
+    summary:
+      'Ajuste sutil de bordas incisais, volume e simetria para um sorriso harmônico, leve e natural.',
+    image: '/images/antes-depois-3.jpg',
+    alt: 'Antes e depois de estética dental conservadora em paciente feminina realizado pelo Dr. Nicolas Martins',
+  },
+]
+
 export const COMPARATIVE_TABLE = {
-  columns: ['Procedimento', 'Indicação Principal', 'Duração Média', 'Técnica Empregada', 'Frequência Recomendada'],
+  columns: [
+    'Procedimento',
+    'Indicação Principal',
+    'Duração Média',
+    'Técnica Empregada',
+    'Manutenção Recomendada',
+  ],
   rows: [
     {
-      procedimento: 'Profilaxia (Limpeza)',
-      indicacao: 'Placa, manchas e prevenção',
-      duracao: '30 a 45 min',
-      tecnica: 'Ultrassom + Polimento coronário',
-      frequencia: 'A cada 6 meses',
+      procedimento: 'Facetas em Resina Composta',
+      indicacao: 'Forma, cor, desgastes e diastemas',
+      duracao: '1 a 2 sessões',
+      tecnica: 'Estratificação direta biomimética',
+      frequencia: 'Polimento a cada 6–12 meses',
     },
     {
       procedimento: 'Clareamento Dental',
-      indicacao: 'Escurecimento e amarelamento',
+      indicacao: 'Amarelamento e manchas extrínsecas',
       duracao: '45 a 60 min',
-      tecnica: 'Gel clareador com barreira gengival',
-      frequencia: 'Conforme avaliação anual',
+      tecnica: 'Gel clareador com dessensibilizante',
+      frequencia: 'Revisão anual personalizada',
     },
     {
-      procedimento: 'Endodontia Mecanizada',
-      indicacao: 'Dor de dente aguda / cárie no canal',
-      duracao: '60 a 90 min',
-      tecnica: 'Instrumentos rotatórios mecanizados',
-      frequencia: 'Definitiva no dente tratado',
+      procedimento: 'Reabilitação Oral',
+      indicacao: 'Perda de estrutura e desarmonia oclusal',
+      duracao: 'Planejamento em etapas',
+      tecnica: 'Protocolo estético e funcional integrado',
+      frequencia: 'Acompanhamento semestral',
     },
     {
       procedimento: 'Restauração Estética',
-      indicacao: 'Cárie, trincas e fraturas',
+      indicacao: 'Cáries, trincas e troca de restaurações',
       duracao: '40 a 60 min',
-      tecnica: 'Resina composta fotoativada',
+      tecnica: 'Resina nanoparticulada fotoativada',
       frequencia: 'Revisão periódica anual',
     },
     {
-      procedimento: 'Extração / Cirurgia',
-      indicacao: 'Dentes inviáveis ou sisos',
-      duracao: '45 a 75 min',
-      tecnica: 'Cirurgia atraumática com sutura',
-      frequencia: 'Conforme diagnóstico clínico',
+      procedimento: 'Profilaxia & Prevenção',
+      indicacao: 'Placa bacteriana, tártaro e manutenção',
+      duracao: '30 a 45 min',
+      tecnica: 'Ultrassom + jato e polimento seletivo',
+      frequencia: 'A cada 6 meses',
     },
   ],
 }
 
-export const CHECKLIST_ESCOVACAO = [
+export const CHECKLIST_CUIDADOS_SORRISO = [
   {
     step: 1,
-    title: 'Escolha da Escova',
-    description: 'Opte sempre por escovas com cerdas macias ou extramacias e cabeça pequena, garantindo a limpeza dos dentes do fundo sem machucar a gengiva.',
+    title: 'Escova Extramacia e Técnica Suave',
+    description:
+      'Utilize escovas com cerdas ultramacias e movimentos circulares suaves a 45° na linha gengival para proteger tanto o esmalte quanto facetas e restaurações.',
   },
   {
     step: 2,
-    title: 'Tempo Adequado',
-    description: 'Reserve pelo menos 2 minutos completos para a escovação (30 segundos para cada quadrante da boca). Nunca faça com pressa!',
+    title: 'Fio Dental Todos os Dias',
+    description:
+      'Higienize os espaços interdentais diariamente antes de dormir para evitar inflamação gengival e preservar a margem das restaurações estéticas.',
   },
   {
     step: 3,
-    title: 'Movimentos Certos',
-    description: 'Faça movimentos circulares e suaves, posicionando as cerdas a 45 graus na linha da gengiva, varrendo suavemente para fora.',
+    title: 'Creme Dental de Baixa Abrasividade',
+    description:
+      'Prefira cremes dentais com baixo RDA para manter o polimento espelhado de resinas compostas e evitar micro-riscos na superfície dental.',
   },
   {
     step: 4,
-    title: 'Uso de Fio Dental',
-    description: 'Passe o fio dental todos os dias antes ou após a escovação para higienizar entre os dentes, onde a escova física não consegue alcançar.',
+    title: 'Atenção a Hábitos Parafuncionais',
+    description:
+      'Evite roer unhas, morder tampas de caneta ou abrir embalagens com os dentes. Se houver bruxismo noturno, utilize placa miorrelaxante sob orientação.',
   },
   {
     step: 5,
-    title: 'Atenção à Língua',
-    description: 'Escove a língua delicadamente do fundo para a ponta para eliminar a saburra lingual, mantendo o hálito limpo e prevenindo bactérias.',
+    title: 'Polimento e Revisão Semestral',
+    description:
+      'Retorne ao consultório a cada 6 meses para profilaxia profissional e repolimento estético, mantendo o brilho e a saúde periodontal em dia.',
   },
 ]
 
 export const FAQS = [
   {
-    question: 'Posso tomar café durante o clareamento dental?',
-    answer: 'Sim! Estudos científicos odontológicos modernos comprovam que bebidas pigmentadas, como café, não alteram o resultado final do clareamento dental quando a técnica é supervisionada corretamente pela cirurgiã-dentista.',
+    question: 'Qual a diferença entre facetas em resina composta e lentes de porcelana?',
+    answer:
+      'As facetas em resina composta são esculpidas diretamente sobre os dentes com mínimo ou nenhum desgaste, permitindo ajustes rápidos e reversibilidade. Já as lentes cerâmicas são confeccionadas em laboratório com altíssima estabilidade de cor. Na avaliação clínica, definimos juntos a melhor indicação para o seu caso.',
   },
   {
-    question: 'Qualquer pessoa pode fazer clareamento dental?',
-    answer: 'Não. Gestantes, lactantes, crianças menores de 16 anos, pessoas em tratamento oncológico ou com lesões ativas de cárie e hipersensibilidade dentinária severa devem passar por uma avaliação individualizada antes de qualquer conduta.',
+    question: 'O clareamento dental enfraquece os dentes ou causa muita dor?',
+    answer:
+      'Não! O clareamento profissional atua quebrando moléculas de pigmento sem remover estrutura mineral do esmalte. Utilizamos protocolos dessensibilizantes antes e depois da aplicação para garantir máximo conforto mesmo em pacientes com sensibilidade.',
   },
   {
-    question: 'O clareamento odontológico enfraquece os dentes?',
-    answer: 'Não! O gel clareador profissional age exclusivamente quebrando as moléculas de pigmento retidas nos túbulos dentinários. Ele não remove matéria mineral e não enfraquece a estrutura do esmalte.',
+    question: 'Quanto tempo duram as facetas em resina composta?',
+    answer:
+      'Com boa higiene diária, controle de hábitos como bruxismo e manutenções semestrais de polimento no consultório, as facetas em resina composta mantêm estética e função excelentes por muitos anos.',
   },
   {
-    question: 'O tratamento de canal (Endodontia) dói?',
-    answer: 'Com o avanço da endodontia mecanizada e os modernos anestésicos locais, o tratamento de canal é praticamente livre de dor. O objetivo do procedimento é justamente eliminar a dor aguda provocada pela inflamação ou infecção da polpa.',
+    question: 'Posso ver uma previsão de como meu sorriso ficará antes de fazer?',
+    answer:
+      'Sim! Trabalhamos com planejamento estético e análise facial para alinhar formato, proporção e tonalidade dos dentes às características do seu rosto antes de executar o procedimento definitivo.',
   },
   {
-    question: 'Qual a diferença entre clareamento caseiro e de consultório?',
-    answer: 'No consultório, utilizamos um gel de maior concentração com aplicação direta e proteção gengival em sessões clínicas de cerca de 1 hora. No caseiro, o paciente utiliza moldeiras personalizadas com gel de menor concentração sob supervisão diária. Frequentemente combinamos as duas modalidades para alcançar o resultado mais brilhante e duradouro.',
+    question: 'Onde fica o consultório do Dr. Nicolas Martins?',
+    answer:
+      'A clínica fica na R. José Luís de Freitas, Centro de Torres - RS (CEP 95560-000), com acesso prático tanto para moradores de Torres quanto para pacientes do Litoral Sul de Santa Catarina.',
   },
   {
-    question: 'O consultório atende moradores de Torres/RS e Passo de Torres/SC?',
-    answer: 'Sim! Nosso consultório está localizado no Centro de Passo de Torres (SC), na Rua Nereu Ramos, 179, a menos de 500 metros da ponte de ligação com Torres (RS), oferecendo estacionamento fácil e acesso imediato para as duas cidades irmãs.',
+    question: 'Como agendar uma avaliação ou tirar dúvidas sobre valores?',
+    answer:
+      'O agendamento é feito diretamente pelo WhatsApp oficial (54) 99632-4245. Nossa equipe organiza o melhor horário para sua consulta de avaliação individualizada.',
   },
 ]
 
 export const ARTICLES: Article[] = [
   {
-    slug: 'clareamento-dental-principais-duvidas',
-    title: 'Clareamento Dental: Principais Dúvidas | Dra Daiane Medeiros', // 59 chars (50-60 range)
-    description: 'Descubra se café mancha os dentes no clareamento, se enfraquece o esmalte e quem pode fazer o procedimento com a Dra. Daiane Medeiros em Passo de Torres/SC.', // 159 chars (120-160 range)
+    slug: 'facetas-em-resina-ou-lentes-de-contato-dental',
+    title: 'Facetas em Resina ou Lentes Dentais | Dr. Nicolas Martins', // 57 chars (50-60)
+    description:
+      'Entenda as diferenças entre facetas em resina composta e lentes de contato dental com o Dr. Nicolas Martins em Torres/RS e conquiste um sorriso natural.', // 151 chars (120-160)
     category: 'Estética Dental',
-    readingTime: '3 min de leitura',
-    datePublished: '2026-02-15T09:00:00-03:00',
-    dateModified: '2026-11-13T14:30:00-03:00',
-    excerpt: 'Esclareça os maiores mitos sobre o clareamento dental: posso beber café? Enfraquece os dentes? Veja as respostas da Dra. Daiane Medeiros.',
-    keyTakeaways: [
-      'Alimentação como café e chás não compromete o resultado final do clareamento supervisionado.',
-      'O esmalte dentário não perde resistência mecânica durante o tratamento.',
-      'A sensibilidade é temporária e totalmente controlada com agentes dessensibilizantes modernos.',
-    ],
-    content: [
-      'O clareamento dental é um dos tratamentos estéticos mais procurados no consultório odontológico. No entanto, muitas pessoas ainda hesitam por conta de mitos populares que circulam na internet.',
-      'Uma das dúvidas mais frequentes é: "Posso tomar café durante o clareamento?". A resposta científica é sim! Estudos recentes na área de dentística restauradora demonstraram que o consumo de café não interfere no clareamento de forma permanente quando o tratamento é conduzido com protocolos clínicos modernos.',
-      'Outro mito comum é de que o clareamento enfraquece os dentes. O gel de peróxido de carbamida ou peróxido de hidrogênio atua unicamente quebrando os pigmentos escuros em moléculas menores e incolores. Não há desgaste de esmalte.',
-      'Para saber qual técnica é a ideal para você (clareamento em consultório, caseiro com moldeiras ou a associação de ambos), agende uma avaliação com a Dra. Daiane Medeiros em Passo de Torres/SC.',
-    ],
-  },
-  {
-    slug: 'tratamento-de-canal-sem-dor-passo-de-torres',
-    title: 'Tratamento de Canal Sem Dor em Passo de Torres | Dra Daiane', // 59 chars (50-60 range)
-    description: 'Entenda como a endodontia mecanizada trata o canal dentário sem dor, com rapidez e segurança no consultório da Dra. Daiane Medeiros Torres em Passo de Torres.', // 159 chars (120-160 range)
-    category: 'Endodontia',
     readingTime: '4 min de leitura',
-    datePublished: '2026-03-10T10:00:00-03:00',
-    dateModified: '2026-11-13T14:30:00-03:00',
-    excerpt: 'A endodontia mecanizada transformou o tratamento de canal em um procedimento rápido, preciso e sem dor. Conheça a tecnologia utilizada pela Dra. Daiane Medeiros.',
+    datePublished: '2026-02-20T09:00:00-03:00',
+    dateModified: '2026-11-28T14:30:00-03:00',
+    excerpt:
+      'Descubra quando escolher facetas em resina composta estratificada ou lentes cerâmicas e como alcançar resultados naturais sem artificialidade.',
     keyTakeaways: [
-      'Motores elétricos e limas rotatórias reduzem expressivamente o tempo na cadeira.',
-      'O localizador apical digital confere precisão micrométrica ao comprimento do canal.',
-      'O procedimento alivia a dor e evita a perda de dentes vitais.',
+      'A escolha entre resina e cerâmica depende da estrutura dental existente e dos objetivos estéticos.',
+      'Técnicas contemporâneas priorizam a preservação máxima do esmalte saudável.',
+      'Proporção, textura e translucidez são o segredo de um sorriso natural e elegante.',
     ],
     content: [
-      'A expressão "tratamento de canal" costumava assustar muitos pacientes no passado. No entanto, com a evolução da odontologia e a chegada da Endodontia Mecanizada, essa realidade mudou radicalmente.',
-      'Em nosso consultório na Rua Nereu Ramos, 179, em Passo de Torres, utilizamos instrumentação rotatória e reciprocante acionada por motor digital de precisão. Isso significa que o canal é limpo e modelado com suavidade, eliminando a fadiga muscular e o desconforto.',
-      'Associado ao localizador apical eletrônico, conseguimos identificar exatamente o término da raiz sem a necessidade de múltiplas radiografias repetidas, garantindo uma obturação hermética.',
-      'Se você sente dor ao mastigar, sensibilidade prolongada ao quente e frio ou inchaço na gengiva, não espere a infecção avançar. O tratamento de canal precoce salva o seu dente natural.',
+      'Transformar o sorriso não significa padronizar dentes excessivamente brancos ou artificiais. Na odontologia estética moderna, o verdadeiro diferencial está em respeitar a anatomia, a idade e os traços faciais de cada paciente.',
+      'As facetas em resina composta permitem corrigir formato, fechar espaços entre dentes (diastemas), restaurar bordas desgastadas e harmonizar a cor diretamente no consultório, com mínimo ou nenhum desgaste dental.',
+      'Já as lentes de contato em porcelana são lâminas cerâmicas ultrafinas indicadas para casos específicos que demandam máxima estabilidade cromática ou reabilitações mais amplas.',
+      'Durante a avaliação na Dr. Nicolas Martins - Clinic, em Torres/RS, analisamos fotografia clínica, oclusão e proporções faciais para indicar o protocolo mais conservador e duradouro para você.',
     ],
   },
   {
-    slug: 'checklist-escovacao-perfeita-saude-bucal',
-    title: 'Checklist da Escovação Perfeita | Dicas Dra Daiane Medeiros', // 59 chars (50-60 range)
-    description: 'Aprenda os 5 passos da escovação ideal com a Dra. Daiane Medeiros: cerdas macias, movimentos corretos, fio dental e higiene bucal para toda a família.', // 153 chars (120-160 range)
-    category: 'Prevenção & Higiene',
+    slug: 'clareamento-dental-seguro-torres-rs',
+    title: 'Clareamento Dental Seguro em Torres RS | Dr Nicolas Martins', // 59 chars (50-60)
+    description:
+      'Saiba como funciona o clareamento dental supervisionado com proteção do esmalte e controle de sensibilidade na clínica do Dr. Nicolas Martins em Torres.', // 150 chars (120-160)
+    category: 'Clareamento & Brilho',
     readingTime: '3 min de leitura',
-    datePublished: '2026-04-05T11:00:00-03:00',
-    dateModified: '2026-11-13T14:30:00-03:00',
-    excerpt: 'Cuidar do seu sorriso é um compromisso diário com seu bem-estar. Siga o checklist de 5 passos da Dra. Daiane para manter os dentes sempre brilhantes e saudáveis.',
+    datePublished: '2026-03-15T10:00:00-03:00',
+    dateModified: '2026-11-28T14:30:00-03:00',
+    excerpt:
+      'Conheça os protocolos clínicos que devolvem luminosidade aos dentes com segurança, conforto e sem agredir o esmalte dentário.',
     keyTakeaways: [
-      'Cerdas macias evitam a retração gengival e o desgaste cervical dos dentes.',
-      'Dois minutos é o tempo mínimo necessário para higienizar todas as faces dentárias.',
-      'O fio dental diário é indispensável para remover a placa entre os dentes.',
+      'O gel clareador profissional não desgasta nem enfraquece a estrutura do dente.',
+      'Protocolos combinados (consultório + moldeira) oferecem resultado superior e mais estável.',
+      'A dessensibilização prévia torna a experiência confortável mesmo em dentes sensíveis.',
     ],
     content: [
-      'Seu sorriso reflete seu bem-estar, e o maior compromisso com a sua saúde começa diante do espelho do banheiro todos os dias.',
-      'Muitos pacientes acreditam que escovas de cerdas duras limpam melhor, mas isso é um erro grave. Cerdas duras podem causar retração da gengiva e expor a raiz do dente, provocando sensibilidade aguda. A recomendação da Dra. Daiane é optar sempre por cerdas macias e cabeça anatômica.',
-      'Outro ponto essencial é não aplicar força excessiva: a placa bacteriana é mole e sai com movimentos circulares e suaves, sem precisar esfregar o dente como se fosse uma panela.',
-      'Finalize sempre com o uso de fio dental entre todos os dentes e uma escovação suave da língua. E lembre-se: a visita preventiva ao consultório a cada 6 meses é o segredo para nunca ser surpreendido por dores ou tratamentos complexos!',
+      'O clareamento dental supervisionado é uma das formas mais conservadoras e eficazes de rejuvenescer o sorriso, removendo pigmentações acumuladas ao longo dos anos.',
+      'Antes de iniciar o tratamento, realizamos uma avaliação detalhada para verificar a presença de cáries, trincas ou restaurações antigas que precisem de atenção, garantindo segurança biológica total.',
+      'Com géis de padrão clínico e agentes dessensibilizantes modernos, é possível alcançar vários tons de clareamento mantendo a translucidez natural do esmalte.',
+      'Agende sua avaliação em Torres/RS pelo WhatsApp (54) 99632-4245 e descubra o protocolo ideal para o seu sorriso.',
+    ],
+  },
+  {
+    slug: 'cuidados-essenciais-longevidade-do-sorriso',
+    title: 'Cuidados para Longevidade do Sorriso | Dr. Nicolas Martins', // 58 chars (50-60)
+    description:
+      'Guia prático do Dr. Nicolas Martins com 5 hábitos diários para preservar facetas em resina, clareamento dental e saúde bucal em Torres/RS e Litoral SC.', // 149 chars (120-160)
+    category: 'Manutenção & Prevenção',
+    readingTime: '3 min de leitura',
+    datePublished: '2026-04-10T11:00:00-03:00',
+    dateModified: '2026-11-28T14:30:00-03:00',
+    excerpt:
+      'Veja os 5 cuidados simples que mantêm o brilho espelhado das suas facetas e a saúde da gengiva intactos por muito mais tempo.',
+    keyTakeaways: [
+      'Cerdas extramacias e cremes de baixa abrasividade preservam o polimento estético.',
+      'O uso diário de fio dental protege a saúde gengival ao redor de facetas e restaurações.',
+      'Consultas semestrais de profilaxia e repolimento garantem longevidade ao investimento.',
+    ],
+    content: [
+      'Depois de conquistar um sorriso mais harmônico e luminoso, a manutenção diária é o fator decisivo para preservar a estética e a saúde bucal a longo prazo.',
+      'Escovas de cerdas duras e pastas muito abrasivas podem riscar microscópicamente o esmalte e as resinas compostas, tirando o brilho natural. Opte sempre por cerdas extramacias.',
+      'Se você aperta ou range os dentes durante o sono, conversar com o cirurgião-dentista sobre uma placa de proteção evita fraturas e desgastes precoces.',
+      'Por fim, o retorno semestral para limpeza ultrassônica e polimento profissional mantém seu sorriso com aspecto de recém-finalizado durante todo o ano.',
     ],
   },
 ]

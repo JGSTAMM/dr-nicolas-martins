@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'pt_BR',
     url: `${SITE_URL}${LINKS_PAGE_METADATA.canonical}`,
-    siteName: 'Dra. Daiane Medeiros Odontologia',
+    siteName: SITE_METADATA.clinicName,
     title: LINKS_PAGE_METADATA.title,
     description: LINKS_PAGE_METADATA.description,
     images: [
@@ -31,14 +31,14 @@ export const metadata: Metadata = {
         url: '/images/og-cover.jpg',
         width: 1200,
         height: 630,
-        alt: 'Links Rápidos - Dra. Daiane Medeiros Torres - CRO/SC 24960',
+        alt: 'Links Rápidos - Dr. Nicolas Martins - Torres RS e SC',
         type: 'image/jpeg',
       },
       {
         url: '/images/og-square.jpg',
         width: 600,
         height: 600,
-        alt: 'Dra. Daiane Medeiros - Links e Agendamento',
+        alt: 'Dr. Nicolas Martins - Links e Agendamento',
         type: 'image/jpeg',
       },
     ],
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     title: LINKS_PAGE_METADATA.title,
     description: LINKS_PAGE_METADATA.description,
     images: ['/images/og-cover.jpg'],
-    creator: '@dra_daiane_medeiros',
+    creator: '@dr.nicolasmartins',
   },
 }
 
@@ -64,7 +64,11 @@ export default function LinksPage() {
       name: SITE_METADATA.clinicName,
       telephone: SITE_METADATA.phone,
       hasMap: SITE_METADATA.googleMapsUrl,
-      sameAs: [SITE_METADATA.instagram, SITE_METADATA.googleMapsUrl],
+      sameAs: [
+        SITE_METADATA.instagram,
+        SITE_METADATA.threadsUrl,
+        SITE_METADATA.googleMapsUrl,
+      ],
     },
     creator: {
       '@type': 'Organization',
@@ -85,11 +89,11 @@ export default function LinksPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="relative min-h-screen flex flex-col justify-between bg-champagne-50 text-espresso-900 overflow-x-hidden">
-        {/* Ambient Dotted Pattern */}
+      <div className="relative min-h-screen flex flex-col justify-between bg-obsidian-900 text-marfim-50 overflow-x-hidden">
+        {/* Ambient Gold Dotted Pattern */}
         <div
           aria-hidden="true"
-          className="pointer-events-none fixed inset-0 z-0 opacity-35 bg-[radial-gradient(#C5A059_1px,transparent_1px)] [background-size:24px_24px]"
+          className="pointer-events-none fixed inset-0 z-0 opacity-20 bg-[radial-gradient(#D4AF37_1px,transparent_1px)] [background-size:26px_26px]"
         />
 
         {/* Interactive 3D Anatomical Molar Tooth Background */}
@@ -100,13 +104,13 @@ export default function LinksPage() {
           <div className="max-w-xl mx-auto flex items-center justify-between">
             <Link
               href="/"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white/80 backdrop-blur-md text-espresso-900 border border-dourado/30 shadow-sm hover:bg-white transition-colors"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-obsidian-850/90 backdrop-blur-md text-marfim-50 border border-ouro/35 shadow-sm hover:bg-obsidian-800 transition-colors"
             >
-              <ArrowLeft className="w-3.5 h-3.5 text-bordo" />
+              <ArrowLeft className="w-3.5 h-3.5 text-ouro" />
               <span>Site Completo</span>
             </Link>
 
-            <span className="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-espresso-900/90 text-champagne-100 backdrop-blur-md">
+            <span className="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gradient-to-r from-ouro-light to-ouro text-obsidian-950">
               Bio Oficial
             </span>
           </div>
@@ -118,22 +122,22 @@ export default function LinksPage() {
         </main>
 
         {/* Compact Footer with Address & Mandatory Pixirica Signature */}
-        <footer className="relative z-10 w-full py-6 px-4 border-t border-dourado/20 bg-white/70 backdrop-blur-md">
+        <footer className="relative z-10 w-full py-6 px-4 border-t border-ouro/25 bg-obsidian-950/85 backdrop-blur-md">
           <div className="max-w-xl mx-auto text-center space-y-2">
-            <p className="text-xs text-espresso-800 font-medium flex items-center justify-center gap-1.5">
-              <MapPin className="w-3.5 h-3.5 text-bordo shrink-0" />
+            <p className="text-xs text-marfim-200 font-medium flex items-center justify-center gap-1.5">
+              <MapPin className="w-3.5 h-3.5 text-ouro shrink-0" />
               <span>{SITE_METADATA.address.fullFormatted}</span>
             </p>
-            <p className="text-[11px] text-espresso-700">
-              © {new Date().getFullYear()} {SITE_METADATA.name} ({SITE_METADATA.cro})
+            <p className="text-[11px] text-marfim-300">
+              © {new Date().getFullYear()} {SITE_METADATA.clinicName}
             </p>
-            <p className="text-xs font-medium text-espresso-900">
+            <p className="text-xs font-medium text-marfim-100">
               Desenvolvido com excelência por{' '}
               <a
                 href={SITE_METADATA.developer.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-bold text-dourado-deep hover:underline"
+                className="font-bold text-ouro-light hover:underline"
               >
                 {SITE_METADATA.developer.name}
               </a>

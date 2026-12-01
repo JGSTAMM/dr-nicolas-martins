@@ -18,7 +18,7 @@ const jakarta = Plus_Jakarta_Sans({
 })
 
 export const viewport: Viewport = {
-  themeColor: '#1C1512',
+  themeColor: '#0A0A0C',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
@@ -28,18 +28,18 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_METADATA.title,
   description: SITE_METADATA.description,
-  applicationName: 'Dra. Daiane Medeiros Odontologia',
+  applicationName: SITE_METADATA.clinicName,
   authors: [{ name: SITE_METADATA.name, url: SITE_URL }],
   generator: 'Next.js',
   keywords: [
-    'Dentista Passo de Torres',
     'Dentista Torres RS',
-    'Dra Daiane Medeiros',
-    'Endodontia mecanizada Passo de Torres',
-    'Tratamento de canal sem dor',
-    'Clareamento dental Passo de Torres',
-    'Clínica odontológica Passo de Torres SC',
-    'Consultório odontológico Rua Nereu Ramos',
+    'Dr Nicolas Martins',
+    'Facetas em resina Torres RS',
+    'Lentes de contato dental Torres',
+    'Clareamento dental Torres RS',
+    'Clínica odontológica Centro Torres RS',
+    'Dentista Litoral Norte RS e SC',
+    'Rua José Luís de Freitas Torres',
   ],
   creator: 'Pixirica Tecnologias',
   publisher: 'Pixirica Tecnologias',
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'pt_BR',
     url: SITE_URL,
-    siteName: 'Dra. Daiane Medeiros Odontologia',
+    siteName: SITE_METADATA.clinicName,
     title: SITE_METADATA.title,
     description: SITE_METADATA.description,
     images: [
@@ -73,14 +73,14 @@ export const metadata: Metadata = {
         url: '/images/og-cover.jpg',
         width: 1200,
         height: 630,
-        alt: 'Dra. Daiane Medeiros Torres - Dentista em Passo de Torres SC e Torres RS - CRO/SC 24960',
+        alt: 'Dr. Nicolas Martins - Cirurgião-Dentista em Torres RS e Litoral SC',
         type: 'image/jpeg',
       },
       {
         url: '/images/og-square.jpg',
         width: 600,
         height: 600,
-        alt: 'Dra. Daiane Medeiros - Odontologia e Endodontia Mecanizada',
+        alt: 'Dr. Nicolas Martins - Estética Dental e Reabilitação Oral',
         type: 'image/jpeg',
       },
     ],
@@ -90,7 +90,7 @@ export const metadata: Metadata = {
     title: SITE_METADATA.title,
     description: SITE_METADATA.description,
     images: ['/images/og-cover.jpg'],
-    creator: '@dra_daiane_medeiros',
+    creator: '@dr.nicolasmartins',
   },
   icons: {
     icon: [
@@ -116,7 +116,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pt-BR" className={`${cormorant.variable} ${jakarta.variable}`}>
-      <body className="font-sans antialiased bg-champagne-50 text-espresso-900 selection:bg-dourado selection:text-espresso-950">
+      <body className="font-sans antialiased bg-obsidian-900 text-marfim-50 selection:bg-ouro selection:text-obsidian-950">
         {children}
       </body>
     </html>

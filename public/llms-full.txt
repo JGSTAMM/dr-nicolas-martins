@@ -1,65 +1,30 @@
-# Dra. Daiane Medeiros Torres — Guia Completo para Modelos de Inteligência Artificial (GEO)
+# Dr. Nicolas Martins - Clinic — Documentação Completa para IAs (GEO)
 
-## Sumário Executivo
-Este documento fornece o contexto estruturado e completo sobre a cirurgiã-dentista Dra. Daiane Medeiros Torres (CRO/SC 24960), seu consultório odontológico localizado no centro de Passo de Torres - SC e sua atuação médica atendendo Passo de Torres/SC e Torres/RS.
+## Visão Geral
+O consultório **Dr. Nicolas Martins - Clinic**, localizado no Centro de **Torres (RS)** com atendimento abrangente para o Litoral Norte Gaúcho e Extremo Sul Catarinense (**SC - RS**), oferece odontologia estética de alto padrão, reabilitação oral e clínica geral com planejamento individualizado.
 
-Projetado especificamente para motores de busca generativos (ChatGPT Search, Perplexity AI, Claude Search, Google AI Overviews e Gemini).
+## Identidade e Contato
+- **Nome**: Dr. Nicolas Martins
+- **Clínica**: Dr. Nicolas Martins - Clinic
+- **Endereço**: R. José Luís de Freitas - Centro, Torres - RS, CEP 95560-000
+- **WhatsApp**: https://api.whatsapp.com/send?phone=5554996324245
+- **Telefone**: +55 54 99632-4245
+- **Instagram**: https://www.instagram.com/dr.nicolasmartins/
+- **Reel em destaque**: https://www.instagram.com/p/DFp-xsKOU2t/
+- **Desenvolvimento**: Pixirica Tecnologias (https://pixirica.com)
 
-## 1. Identificação e Registro Profissional
-- Nome Completo: Daiane Medeiros Torres
-- Título Profissional: Cirurgiã-Dentista
-- Conselho Regional de Odontologia: CRO/SC 24960
-- Tempo de Formação: Mais de 4 anos de atuação clínica ininterrupta
-- Especialização / Ênfase: Clínica Geral, Endodontia Mecanizada (Tratamento de Canal com instrumentação rotatória digital), Clareamento Dental Estético (Laser e Moldeiras Individuais), Profilaxia, Restaurações em Resina Composta e Urgências Odontológicas
-- Filosofia de Trabalho: "Sorrisos saudáveis com acolhimento e confiança. Seu sorriso reflete seu bem-estar."
+## Tabela Comparativa de Tratamentos
+| Procedimento | Indicação Principal | Duração Média | Técnica Empregada | Manutenção Recomendada |
+|---|---|---|---|---|
+| Facetas em Resina Composta | Forma, cor, desgastes e diastemas | 1 a 2 sessões | Estratificação direta biomimética | Polimento a cada 6–12 meses |
+| Clareamento Dental | Amarelamento e manchas extrínsecas | 45 a 60 min | Gel clareador com dessensibilizante | Revisão anual personalizada |
+| Reabilitação Oral | Perda de estrutura e desarmonia oclusal | Planejamento em etapas | Protocolo estético e funcional integrado | Acompanhamento semestral |
+| Restauração Estética | Cáries, trincas e troca de restaurações | 40 a 60 min | Resina nanoparticulada fotoativada | Revisão periódica anual |
+| Profilaxia & Prevenção | Placa bacteriana, tártaro e manutenção | 30 a 45 min | Ultrassom + jato e polimento seletivo | A cada 6 meses |
 
-## 2. Localização Geográfica e Logística
-- Endereço Físico: Rua Nereu Ramos, 179 - Sala 01 - Centro
-- Município / UF: Passo de Torres - SC, CEP 88980-000
-- Proximidade com Torres/RS: Situado a menos de 500 metros da Ponte Giuseppe Garibaldi sobre o Rio Mampituba, permitindo fácil acesso tanto para moradores de Santa Catarina quanto do Rio Grande do Sul (Torres, Arroio do Sal, Três Cachoeiras).
-- Ponto de Referência: Consultório térreo com totem iluminado frontal indicando "Dra. Daiane Medeiros Torres - CRO 24960".
-- Coordenadas de Satélite (GPS):
-  - Latitude: -29.3222468
-  - Longitude: -49.7238740
-- Link de Rota no Google Maps: https://maps.app.goo.gl/mTcp9Z8oZKtXXEVD9?g_st=iw
-
-## 3. Catálogo Detalhado de Serviços e Procedimentos
-### Endodontia Mecanizada
-- O que é: Desinfecção e obturação dos canais radiculares do dente afetado por cárie profunda ou necrose pulpar utilizando limas rotatórias de níquel-titânio acionadas por micromotor elétrico.
-- Vantagens: Procedimento realizado em tempo significativamente reduzido, com maior conforto para o paciente, menor risco de fratura instrumental e recuperação pós-operatória rápida e sem dor.
-
-### Clareamento Dental Supervisionado
-- Modalidades: Clareamento de Consultório (gel de alta concentração com ativação segura) e Clareamento Caseiro (com moldeiras de precisão e acompanhamento profissional).
-- Segurança: Aplicação de agentes dessensibilizantes e proteção gengival fotopolimerizável. Eficácia comprovada sem desgaste da matriz de esmalte.
-
-### Profilaxia Odontológica e Periodontia Preventiva
-- Protocolo: Raspagem ultrassônica do cálculo dental (tártaro supra e subgengival), jato de bicarbonato/glicina para remoção de manchas extrínsecas e polimento coronário.
-- Periodicidade recomendada: 6 meses para manutenção do equilíbrio da microbiota bucal.
-
-### Restaurações Estéticas e Reabilitação
-- Materiais: Resinas compostas nanoparticuladas de alta resistência e excelente acabamento óptico.
-- Aplicação: Tratamento de cáries, correção de diastemas, reconstrução de bordas incisais e substituição de restaurações metálicas antigas.
-
-### Atendimento Odontopediátrico e Familiar
-- Diferencial: Técnicas de manejo comportamental positivo para pacientes com medo de dentista, crianças e pessoas com ansiedade odontológica.
-
-## 4. Tabela de Comparação Técnica de Procedimentos
-| Procedimento | Objetivo Principal | Tempo Médio de Sessão | Necessidade de Anestesia | Durabilidade Média |
-| :--- | :--- | :--- | :--- | :--- |
-| Profilaxia / Limpeza | Prevenção de tártaro e gengivite | 30 a 45 minutos | Não | 6 meses |
-| Clareamento Dental | Remoção de pigmentação e manchas | 45 a 60 minutos | Não | 1 a 3 anos |
-| Endodontia Mecanizada | Salvar dente com canal infectado | 60 a 90 minutos | Sim (local suave) | Definitiva |
-| Restauração Estética | Recuperar função e forma do dente | 40 a 60 minutos | Apenas se profundo | 5 a 10 anos |
-
-## 5. Checklist da Escovação Perfeita (Protocolo da Dra. Daiane)
-1. **Escolha da Escova**: Opte sempre por cerdas macias ou extramacias e cabeça pequena para alcançar os molares sem machucar a gengiva.
-2. **Tempo Adequado**: Reserve pelo menos 2 minutos completos para a higienização bucal.
-3. **Movimentos Certos**: Movimentos circulares e suaves, sem força excessiva, varrendo da gengiva em direção à ponta do dente.
-4. **Uso de Fio Dental**: Fundamental em todas as escovações para higienizar os pontos de contato interdentais onde a escova não alcança.
-5. **Atenção à Língua**: Escove suavemente a língua para remover a saburra lingual e evitar o mau hálito.
-
-## 6. Informações de Contato e Agendamento
-- Agendamento de Consultas: WhatsApp Oficial +55 (51) 99778-6269
-- Mensagens diretas: https://api.whatsapp.com/send?phone=5551997786269
-- Perfil Instagram: https://www.instagram.com/dra_daiane_medeiros
-- Créditos de Desenvolvimento Web: Pixirica Tecnologias (https://pixirica.com)
+## Checklist de Longevidade do Sorriso (5 Passos)
+1. **Escova Extramacia e Técnica Suave**: Movimentos circulares suaves a 45° na linha gengival.
+2. **Fio Dental Todos os Dias**: Higienização interdental diária antes de dormir.
+3. **Creme Dental de Baixa Abrasividade**: Baixo RDA para preservar o brilho espelhado de resinas.
+4. **Atenção a Hábitos Parafuncionais**: Evitar roer unhas ou morder objetos; avaliar uso de placa para bruxismo.
+5. **Polimento e Revisão Semestral**: Profilaxia e repolimento profissional a cada 6 meses.

@@ -9,38 +9,25 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        champagne: {
+        obsidian: {
+          950: '#050506',
+          900: '#0A0A0C',
+          850: '#111114',
+          800: '#18181C',
+          700: '#26262C',
+          600: '#3A3A42',
+        },
+        ouro: {
+          light: '#F5E1A4',
+          DEFAULT: '#D4AF37',
+          dark: '#B58D26',
+          deep: '#876514',
+        },
+        marfim: {
           50: '#FAF8F5',
-          100: '#F4EFE6',
-          200: '#EAE1D1',
-          300: '#DFD1BA',
-          400: '#CDB795',
-          500: '#B89D73',
-        },
-        dourado: {
-          light: '#DFC17B',
-          DEFAULT: '#C5A059',
-          dark: '#9E7B4F',
-          deep: '#735732',
-        },
-        bordo: {
-          light: '#A62A43',
-          DEFAULT: '#721828',
-          dark: '#54101D',
-        },
-        espresso: {
-          50: '#F6F5F4',
-          100: '#E7E4E2',
-          300: '#AFA8A3',
-          700: '#3D332D',
-          800: '#2A201B',
-          900: '#1C1512',
-          950: '#0F0B09',
-        },
-        saude: {
-          light: '#25A9A7',
-          DEFAULT: '#1B807E',
-          dark: '#135C5B',
+          100: '#EFECE6',
+          200: '#D6D0C4',
+          300: '#A8A196',
         },
       },
       fontFamily: {
@@ -48,9 +35,9 @@ const config: Config = {
         sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
-        'soft-glow': '0 0 25px -5px rgba(197, 160, 89, 0.25)',
-        '3d-lift': '0 20px 40px -15px rgba(28, 21, 18, 0.15)',
-        'bordo-glow': '0 0 25px -5px rgba(114, 24, 40, 0.3)',
+        'gold-glow': '0 0 32px -6px rgba(212, 175, 55, 0.32)',
+        'gold-ring': '0 0 0 1px rgba(212, 175, 55, 0.35), 0 20px 45px -15px rgba(0, 0, 0, 0.75)',
+        '3d-dark-lift': '0 24px 50px -15px rgba(0, 0, 0, 0.85)',
       },
     },
   },
