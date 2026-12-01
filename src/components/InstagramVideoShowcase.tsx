@@ -64,7 +64,7 @@ export default function InstagramVideoShowcase({
                 <video
                   ref={videoRef}
                   src="/videos/dr-nicolas-reel.mp4"
-                  poster="/images/dr-nicolas-atendimento.jpg"
+                  poster="/images/dr-nicolas-reel-poster.jpg"
                   autoPlay
                   muted
                   loop
